@@ -4,16 +4,15 @@
 
 # Swaroop Bagal
 
-### Aspiring Software Tester | QA Automation Engineer
+### Software Testing | Python Automation | API Testing
 
 **MCA Graduate (2025) · C-DAC Certified · Pune, India**
 
-I build practical software-testing projects using Python, Selenium, PyTest, and REST APIs.  
-My focus is on writing clear test cases, automating repeatable checks, reporting defects, and improving product quality.
+I turn test scenarios into repeatable checks. I practise manual testing, UI automation, and REST API validation through hands-on projects built with Python and PyTest.
 
 [![GitHub](https://img.shields.io/badge/GitHub-swaroopbagal-181717?style=for-the-badge&logo=github)](https://github.com/swaroopbagal)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:swaroopbagal06@gmail.com)
-[![Profile Views](https://komarev.com/ghpvc/?username=swaroopbagal&style=for-the-badge&color=blue)](https://github.com/swaroopbagal)
+![Focus](https://img.shields.io/badge/Focus-Quality%20Assurance-0A7B83?style=for-the-badge)
 
 </div>
 
@@ -23,20 +22,36 @@ My focus is on writing clear test cases, automating repeatable checks, reporting
 
 - 🎓 MCA graduate (2025) and C-DAC certified.
 - 🧪 Focused on **Manual Testing and QA Automation**.
-- 🐍 Use Python, Selenium WebDriver, and PyTest to automate UI checks.
-- 🔌 Practice REST API testing with Requests and Postman.
-- 🗃️ Learning SQL-based validation and improving test-design skills.
+- 🐍 Building UI automation with Python, Selenium WebDriver, and PyTest.
+- 🔌 Practising REST API testing with Requests and Postman.
+- 🗃️ Developing SQL and database-validation skills.
 - 🤝 Open to **Fresher Software Tester / QA Engineer opportunities**.
 
-## 🧰 Skills & Tools
+## 🧰 Technical Skills
 
-| Area | Skills |
+| Category | Tools and concepts |
 |---|---|
-| Manual Testing | Test scenarios, test cases, test execution, defect reporting, functional, smoke, sanity, regression |
-| Automation | Python, Selenium WebDriver, PyTest, Page Object Model (POM), explicit waits |
+| Manual QA | Test scenarios, test cases, test execution, defect reporting, functional, smoke, sanity, regression |
+| UI Automation | Python, Selenium WebDriver, PyTest, Page Object Model (POM), explicit waits |
 | API Testing | Postman, REST APIs, Requests, JSON, status-code and response validation |
 | Database | SQL, MySQL |
-| Process & Tools | SDLC, STLC, Agile/Scrum, Jira, Git, GitHub, VS Code |
+| Workflow | SDLC, STLC, Agile/Scrum, Jira, Git, GitHub, VS Code |
+
+## 🧪 How I Approach Testing
+
+```mermaid
+flowchart TD
+    A[Understand requirements] --> B[Identify test scenarios]
+    B --> C[Write test cases]
+    C --> D[Execute tests]
+    D --> E{Actual result matches expected?}
+    E -- Yes --> F[Record Pass]
+    E -- No --> G[Log defect with evidence]
+    G --> H[Retest after fix]
+    H --> I[Run regression tests]
+    F --> J[Share test summary]
+    I --> J
+```
 
 ## 🚀 Featured QA Projects
 
@@ -44,58 +59,58 @@ My focus is on writing clear test cases, automating repeatable checks, reporting
 
 [![Selenium CI](https://github.com/swaroopbagal/selenium-python-automation/actions/workflows/pytest.yml/badge.svg)](https://github.com/swaroopbagal/selenium-python-automation/actions/workflows/pytest.yml)
 
-Python + Selenium WebDriver + PyTest + Page Object Model.
+**Stack:** Python · Selenium WebDriver · PyTest · Page Object Model · GitHub Actions
 
-- Automated login validation (positive and negative scenarios).
-- Automated add-to-cart and cart-content checks.
+- Positive and negative login checks.
+- Add-to-cart and cart-content validation.
 - Reusable page classes, shared browser fixture, and explicit waits.
-- GitHub Actions workflow runs the tests and uploads test evidence.
+- CI workflow runs the suite and uploads test evidence.
 
-**[View source code and setup instructions →](https://github.com/swaroopbagal/selenium-python-automation)**
+[**Explore repository →**](https://github.com/swaroopbagal/selenium-python-automation)
 
 ### 2. REST API Automation Testing
 
 [![API CI](https://github.com/swaroopbagal/api-automation-testing/actions/workflows/pytest.yml/badge.svg)](https://github.com/swaroopbagal/api-automation-testing/actions/workflows/pytest.yml)
 
-Python + Requests + PyTest.
+**Stack:** Python · Requests · PyTest · JSON · GitHub Actions
 
-- Covers GET, POST, PUT, and DELETE requests.
-- Checks successful responses, response data, and a not-found scenario.
-- Includes automated test execution through GitHub Actions.
-- **Latest verified CI run: 5 tests passed.**
+- GET, POST, PUT, and DELETE request checks.
+- Response status, response body, and not-found validation.
+- Automated execution through GitHub Actions.
+- **Verified CI run: 5 tests passed.**
 
-**[View source code and setup instructions →](https://github.com/swaroopbagal/api-automation-testing)**
+[**Explore repository →**](https://github.com/swaroopbagal/api-automation-testing)
 
-### 3. Manual Testing Documentation – E-commerce
+### 3. Manual E-commerce Testing Documentation
 
-Manual QA documentation for an e-commerce demo application.
+**Focus:** Test design · Execution tracking · Defect documentation
 
-- Test scenarios and detailed test cases.
-- Test-execution sheet to record actual results.
-- Bug-report template with steps, expected result, actual result, severity, and priority.
-- Execution sheet is currently marked **Not Run** until hands-on execution is completed.
+- E-commerce test scenarios and detailed test cases.
+- Execution sheet for recording actual results.
+- Bug-report template with reproducible steps, expected and actual results, severity, and priority.
+- Test execution is explicitly marked **Not Run** until completed manually.
 
-**[View manual testing portfolio →](https://github.com/swaroopbagal/Git_Repository/tree/main/Software-Testing-Portfolio/04-manual-testing-ecommerce)**
+[**Explore manual testing work →**](https://github.com/swaroopbagal/Git_Repository/tree/main/Software-Testing-Portfolio/04-manual-testing-ecommerce)
 
-### 4. Complete Software Testing Portfolio
+### 4. Complete Testing Portfolio
 
-A collection of manual testing, API testing, and UI automation practice work.
+[**Browse all portfolio projects →**](https://github.com/swaroopbagal/Git_Repository/tree/main/Software-Testing-Portfolio)
 
-**[Explore all portfolio projects →](https://github.com/swaroopbagal/Git_Repository/tree/main/Software-Testing-Portfolio)**
+## ⚙️ Continuous Integration
 
-## 📈 Continuous Integration
+The UI and API automation repositories include GitHub Actions workflows to install dependencies, run PyTest, and publish test evidence.
 
-My automation repositories use **GitHub Actions** to install dependencies, execute PyTest suites, and publish test reports (and screenshots for the UI suite).
+| Project | Latest verified workflow |
+|---|---|
+| Selenium UI Automation | [View workflow runs](https://github.com/swaroopbagal/selenium-python-automation/actions) |
+| API Automation | [View workflow runs](https://github.com/swaroopbagal/api-automation-testing/actions) |
 
-- [Selenium workflow runs](https://github.com/swaroopbagal/selenium-python-automation/actions)
-- [API workflow runs](https://github.com/swaroopbagal/api-automation-testing/actions)
-
-## 🌱 Currently Improving
+## 🌱 Currently Learning
 
 - Playwright with Python
-- Stronger PyTest fixtures and maintainable automation frameworks
-- API test coverage and SQL validation
-- Test design, edge cases, and clear defect communication
+- Maintainable automation framework design
+- Broader API test coverage and SQL validation
+- Better edge-case analysis and defect communication
 
 ## 📊 GitHub Activity
 
