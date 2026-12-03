@@ -68,12 +68,19 @@ REST API automation project using Python, Requests, and PyTest.
 - API validation and SQL-based data checks
 - Improving Python and PyTest skills
 
-## 📊 GitHub Overview
+## 📊 GitHub Stats & Top Languages
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=swaroopbagal&show_icons=true&hide_border=true&theme=default)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=swaroopbagal&layout=compact&hide_border=true&theme=default)
+<img src="https://github-readme-stats.vercel.app/api?username=swaroopbagal&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=default" alt="Swaroop's GitHub statistics" />
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=swaroopbagal&layout=compact&langs_count=8&hide_border=true&theme=default" alt="Swaroop's most used programming languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=swaroopbagal&hide_border=true&theme=default" alt="Swaroop's GitHub contribution streak" />
 
 </div>
 
