@@ -7,6 +7,7 @@
   <p>
     <a href="https://github.com/swaroopbagal"><img src="https://img.shields.io/badge/GitHub-swaroopbagal-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
     <a href="mailto:swaroopbagal06@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+    <a href="https://www.linkedin.com/in/swaroop-bagal/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
     <img src="https://img.shields.io/badge/Available%20for-Fresher%20QA%20Roles-168B78?style=for-the-badge" alt="Open to fresher QA roles"/>
   </p>
   <p><b>Building confidence in software, one test at a time.</b></p>
@@ -150,6 +151,7 @@ Both automation repositories use **GitHub Actions** to install dependencies, exe
 
 <div align="center">
   <a href="mailto:swaroopbagal06@gmail.com"><img src="https://img.shields.io/badge/Email-swaroopbagal06%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Swaroop"/></a>
+  <a href="https://www.linkedin.com/in/swaroop-bagal/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/swaroopbagal"><img src="https://img.shields.io/badge/GitHub-Follow%20me-181717?style=for-the-badge&logo=github" alt="GitHub profile"/></a>
   <p><i>Thanks for stopping by. Feel free to explore my projects!</i></p>
 </div>
