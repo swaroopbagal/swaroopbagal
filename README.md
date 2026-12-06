@@ -4,7 +4,7 @@
 -->
 
 <div align="center">
-  <img src="assets/qa-banner.svg" alt="Swaroop Bagal | Software Testing and QA Automation" width="100%" />
+  <img src="assets/profile-banner.svg" alt="Swaroop Bagal | Software Testing and QA Automation" width="100%" />
 
   <p>
     <a href="https://github.com/swaroopbagal"><img src="https://img.shields.io/badge/GitHub-swaroopbagal-181717?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
@@ -13,9 +13,14 @@
     <img src="https://img.shields.io/badge/Opportunity-Open%20to%20QA%20Roles-168B78?style=for-the-badge" alt="Open to QA opportunities" />
   </p>
 
-  <h2>Software Testing • QA Automation • API Testing</h2>
-  <p><b>MCA Graduate (2025) · C-DAC Certified · Pune, India</b></p>
-  <p><i>Focused on reliable software through thoughtful testing and practical automation.</i></p>
+  <h2>🧪 Software Testing • QA Automation • API Testing</h2>
+  <p><b>🎓 MCA Graduate (2025) · 🏅 C-DAC Certified · 📍 Pune, India</b></p>
+  <p><i>“Breaking Bugs. Building Quality. Automating Confidence.”</i></p>
+  <p>
+    <img src="https://img.shields.io/badge/Manual%20Testing-Ready-168B78?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Manual testing" />
+    <img src="https://img.shields.io/badge/QA%20Automation-Python%20%7C%20Selenium-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="QA automation" />
+    <img src="https://img.shields.io/badge/API%20Testing-Postman-orange?style=for-the-badge&logo=postman&logoColor=white" alt="API testing" />
+  </p>
 </div>
 
 ---
@@ -116,6 +121,15 @@ These repositories showcase hands-on QA practice. Open each project README for s
     </td>
   </tr>
 </table>
+
+## 🧭 Explore My QA Portfolio
+
+<div align="center">
+  <a href="https://github.com/swaroopbagal/selenium-automation-framework"><img src="https://img.shields.io/badge/Automation%20Framework-Explore-1769aa?style=for-the-badge" alt="Explore automation framework" /></a>
+  <a href="https://github.com/swaroopbagal/ecommerce-end-to-end-testing"><img src="https://img.shields.io/badge/E--Commerce%20Testing-Explore-168B78?style=for-the-badge" alt="Explore e-commerce testing" /></a>
+  <a href="https://github.com/swaroopbagal/banking-app-manual-testing"><img src="https://img.shields.io/badge/Banking%20Manual%20QA-Explore-6C5CE7?style=for-the-badge" alt="Explore banking manual QA" /></a>
+  <a href="https://github.com/swaroopbagal/api-automation-testing"><img src="https://img.shields.io/badge/API%20Automation-Explore-CC5500?style=for-the-badge" alt="Explore API automation" /></a>
+</div>
 
 ## 🏆 My Testing Approach
 
