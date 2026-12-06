@@ -122,23 +122,11 @@ These repositories showcase hands-on QA practice. Open each project README for s
   </tr>
 </table>
 
-## 🔄 My Testing Approach
+## 🏆 My Testing Approach
 
 <div align="center">
-  <img src="https://img.shields.io/badge/1-Understand%20Requirements-17365D?style=flat-square" alt="Step 1 Understand requirements" />
-  <img src="https://img.shields.io/badge/2-Design%20Test%20Scenarios-245B91?style=flat-square" alt="Step 2 Design test scenarios" />
-  <img src="https://img.shields.io/badge/3-Write%20Test%20Cases-287C8E?style=flat-square" alt="Step 3 Write test cases" />
-  <img src="https://img.shields.io/badge/4-Execute%20Tests-168B78?style=flat-square" alt="Step 4 Execute tests" />
-  <img src="https://img.shields.io/badge/5-Report%20Defects-9A5B32?style=flat-square" alt="Step 5 Report defects" />
-  <img src="https://img.shields.io/badge/6-Retest%20%26%20Regress-6B55A1?style=flat-square" alt="Step 6 Retest and regression" />
+  <img src="assets/testing-approach.svg" alt="My six-step software testing approach and QA principles" width="100%" />
 </div>
-
-1. Understand requirements and user workflows.
-2. Identify positive, negative and boundary scenarios.
-3. Prepare test cases and test data.
-4. Execute manual and automated checks.
-5. Report reproducible defects with clear evidence.
-6. Retest fixes and perform regression testing.
 
 ## 📈 GitHub Activity & Statistics
 
