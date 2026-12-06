@@ -20,18 +20,13 @@
 
 ---
 
-## 👋 About
+## 👋 About Me
 
-I’m an MCA graduate and C-DAC certified fresher building my career in **Software Testing and Quality Assurance**. I enjoy exploring application workflows, identifying edge cases, writing clear test cases, validating APIs and data, and automating repeatable checks.
+MCA graduate (2025) and C-DAC certified fresher pursuing **Software Testing & QA Automation**. I focus on writing effective test cases, finding defects, and building reliable UI/API automation.
 
-I’m currently focused on entry-level **Software Tester / QA Engineer** opportunities and continuously strengthening my hands-on skills through practical projects.
+**Skills:** Python · Selenium · PyTest · Manual Testing · Postman · SQL · Jira
 
-- **Manual QA:** functional, smoke, sanity, regression, positive, negative and boundary testing
-- **UI automation:** Python, Selenium WebDriver, PyTest and Page Object Model
-- **API testing:** Postman, REST concepts, Python Requests and JSON validation
-- **Database testing:** SQL and MySQL data validation
-- **QA workflow:** test scenarios, test cases, RTM, defect reporting, retesting and regression
-- **Tools:** Jira, Git, GitHub and GitHub Actions
+**Currently:** Building hands-on QA projects and open to entry-level Software Tester / QA Engineer opportunities in Pune or across India.
 
 ## 🧰 Technical Toolkit
 
