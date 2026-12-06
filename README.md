@@ -140,15 +140,23 @@ These repositories showcase hands-on QA practice. Open each project README for s
 5. Report reproducible defects with clear evidence.
 6. Retest fixes and perform regression testing.
 
-## 📈 GitHub Activity
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=swaroopbagal&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub profile statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=swaroopbagal&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
-</div>
+## 📈 GitHub Activity & Statistics
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=swaroopbagal&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=swaroopbagal&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" height="180" alt="GitHub profile statistics: stars, commits and contributions" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=swaroopbagal&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" height="180" alt="Most used programming languages on GitHub" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=swaroopbagal&hide_border=true&background=0D1117&ring=58A6FF&fire=F78166&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" height="180" alt="GitHub contribution streak and activity" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=swaroopbagal&theme=github_dark" width="95%" alt="GitHub contribution and profile activity summary" />
+</p>
+
+<p align="center">
+  <i>Live cards update from public GitHub activity. Language percentages reflect repository code, not overall programming proficiency.</i>
 </p>
 
 ## 🎯 Current Focus
