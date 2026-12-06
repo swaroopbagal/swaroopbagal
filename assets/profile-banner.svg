@@ -4,6 +4,7 @@
 <rect width="1400" height="360" rx="28" fill="url(#g)"/><rect x="8" y="8" width="1384" height="344" rx="22" fill="none" stroke="#1c8ed7" stroke-width="3"/>
 <g opacity=".22" stroke="#23a9ed" fill="none"><path d="M0 285H300L360 225H620M930 0L850 80H720M1120 360L1200 280H1400" stroke-width="3"/><circle cx="1240" cy="90" r="65" stroke-width="2"/><circle cx="1240" cy="90" r="43" stroke-width="2"/><path d="M1240 35V145M1185 90H1295"/></g>
 <g transform="translate(90 78)"><rect width="170" height="170" rx="42" fill="#092a4b" stroke="url(#a)" stroke-width="6"/><path d="M85 34L133 52V91C133 124 111 145 85 157C59 145 37 124 37 91V52Z" fill="#0d4b78" stroke="#36c8ff" stroke-width="5"/><path d="M59 91L77 109L113 71" fill="none" stroke="#a7f3d0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="85" cy="20" r="7" fill="#00d4ff"/></g>
+<text x="315" y="62" fill="#36c8ff" font-family="Arial,sans-serif" font-size="27" font-weight="700">👋 WELCOME TO GITHUB</text>
 <text x="315" y="118" fill="#f5f9ff" font-family="Arial,sans-serif" font-size="60" font-weight="700">SWAROOP BAGAL</text>
 <text x="318" y="165" fill="#9bdcff" font-family="Arial,sans-serif" font-size="27" font-weight="600">MCA Graduate  •  C-DAC Certified</text>
 <text x="318" y="224" fill="#ffffff" font-family="Arial,sans-serif" font-size="34" font-weight="700">Breaking Bugs. Building Quality.</text>
