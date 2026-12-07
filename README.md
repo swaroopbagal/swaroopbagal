@@ -1,6 +1,11 @@
 <!-- Profile README for github.com/swaroopbagal -->
 
 <div align="center">
+  <h1>👋 Welcome to Swaroop’s GitHub Profile!</h1>
+  <p><i>Explore my journey in software testing and QA automation.</i></p>
+</div>
+
+<div align="center">
   <img src="assets/profile-banner.svg" alt="Swaroop Bagal | Software Testing and QA Automation" width="100%" />
 
   <h2>🧪 Software Tester | QA Automation Engineer</h2>
