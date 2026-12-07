@@ -48,7 +48,7 @@ I am an MCA graduate and C-DAC certified fresher focused on **Software Testing a
 |---|---|---|
 | MCA | Dr. D. Y. Patil Centre for Management and Research, Chikhali | 2022–2025 |
 | BCS | Dr. D. Y. Patil Arts, Commerce and Science College, Pimpri | 2019–2022 |
-| PG-DAC / C-DAC | Centre for Development of Advanced Computing (C-DAC), Nashik | 2025 |
+| PG-DAC (C-DAC) | Centre for Development of Advanced Computing (C-DAC), Nashik | 2025–2026 |
 
 ## 🧰 QA Work I Can Do
 
