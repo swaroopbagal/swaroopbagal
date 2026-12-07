@@ -40,6 +40,33 @@ I am an MCA graduate and C-DAC certified fresher focused on **Software Testing a
 | Test Management | Test scenarios, test cases, test data, RTM and defect reports |
 | Tools & Process | Jira, Git, GitHub and Agile/Scrum fundamentals |
 
+
+## 🎓 Education & Certification
+
+| Qualification | Institution | Year |
+|---|---|---|
+| MCA | Dr. D. Y. Patil Centre for Management and Research, Chikhali | 2022–2025 |
+| BCS | Dr. D. Y. Patil Arts, Commerce and Science College, Pimpri | 2019–2022 |
+| PG-DAC / C-DAC | Centre for Development of Advanced Computing (C-DAC), Nashik | 2025 |
+
+## 🧰 QA Work I Can Do
+
+- Convert requirements and user stories into clear test scenarios and test cases.
+- Prepare positive, negative, boundary-value and exploratory test coverage.
+- Execute smoke, sanity, functional, integration and regression testing.
+- Report defects with clear steps, expected vs. actual results, severity and supporting evidence.
+- Retest fixes, verify related functionality and maintain regression coverage.
+- Validate APIs using Postman and verify backend data using SQL queries.
+
+## 📌 What You'll Find in My Repositories
+
+- Test plans, test scenarios and detailed test cases
+- Bug reports and test execution documentation
+- Python-based UI and API automation scripts
+- Reusable Page Object Model (POM) structure and PyTest tests
+- SQL queries for data validation
+- Project README files with setup steps and execution instructions
+
 ## 🚀 Featured Projects
 
 Here are some hands-on projects that demonstrate my testing knowledge and practical skills.
