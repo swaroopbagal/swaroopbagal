@@ -183,7 +183,8 @@ Here are some hands-on projects that demonstrate my testing knowledge and practi
 <div align="center">
   <h3>🤝 Let's Connect</h3>
   <p>I'm always open to learning, collaboration and entry-level QA opportunities.</p>
-  <a href="mailto:swaroopbagal06@gmail.com">Email</a> ·
+  <a href="tel:+917756860180">📞 Call Me</a> ·
+  <a href="mailto:swaroopbagal06@gmail.com">✉️ Email</a> ·
   <a href="https://www.linkedin.com/in/swaroop-bagal/">LinkedIn</a> ·
   <a href="https://github.com/swaroopbagal">GitHub</a>
   <p><i>Thanks for visiting my profile! ⭐</i></p>
