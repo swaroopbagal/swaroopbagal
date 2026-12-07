@@ -15,7 +15,7 @@
     <a href="https://github.com/swaroopbagal"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
     <a href="https://www.linkedin.com/in/swaroop-bagal/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="mailto:swaroopbagal06@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-    <a href="tel:+917756860180"><img src="https://img.shields.io/badge/Phone-%2B91%207756860180-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone: +91 7756860180" /></a>
+    <a href="tel:+917756860180">📞 +91 7756860180</a>
   </p>
   <p><img src="https://img.shields.io/badge/Open%20to-Entry--Level%20QA%20Roles-168B78?style=flat" alt="Open to QA opportunities" /></p>
 </div>
@@ -183,7 +183,7 @@ Here are some hands-on projects that demonstrate my testing knowledge and practi
 <div align="center">
   <h3>🤝 Let's Connect</h3>
   <p>I'm always open to learning, collaboration and entry-level QA opportunities.</p>
-  <a href="tel:+917756860180">📞 Call Me</a> ·
+  <a href="tel:+917756860180">📞 +91 7756860180</a> ·
   <a href="mailto:swaroopbagal06@gmail.com">✉️ Email</a> ·
   <a href="https://www.linkedin.com/in/swaroop-bagal/">LinkedIn</a> ·
   <a href="https://github.com/swaroopbagal">GitHub</a>
