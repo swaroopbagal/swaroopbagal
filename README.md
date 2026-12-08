@@ -159,6 +159,31 @@ Here are some hands-on projects that demonstrate my testing knowledge and practi
 5. **Report** – Log clear defects with evidence in Jira.
 6. **Retest** – Verify fixes and perform regression testing.
 
+
+
+## 🖼️ QA Visual Gallery
+
+A quick visual look at the testing concepts and automation structure I practise.
+
+<div align="center">
+  <img src="assets/qa-test-pyramid.svg" alt="Software testing pyramid showing UI, API and unit testing levels" width="92%" />
+  <br/><br/>
+  <img src="assets/automation-framework.svg" alt="Python PyTest Selenium Page Object Model automation framework architecture" width="100%" />
+</div>
+
+## 🧩 Tools & Technology Logos
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium" />
+  <img src="https://img.shields.io/badge/PyTest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="PyTest" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</div>
+
 ## 📊 GitHub Statistics
 
 <div align="center">
