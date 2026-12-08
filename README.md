@@ -207,11 +207,18 @@ A quick visual look at the testing concepts and automation structure I practise.
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </div>
 
-## 📊 GitHub Statistics
+## 📊 GitHub Statistics & Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=swaroopbagal&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&theme=github_dark" height="175" alt="GitHub profile statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=swaroopbagal&layout=compact&langs_count=8&hide_border=true&theme=github_dark" height="175" alt="Most used programming languages" />
+  <a href="https://github.com/swaroopbagal?tab=repositories">
+    <img src="https://img.shields.io/badge/📁_Explore-My_Repositories-2F80ED?style=for-the-badge" alt="Explore my repositories" />
+  </a>
+  <a href="https://github.com/swaroopbagal?tab=overview">
+    <img src="https://img.shields.io/badge/👤_View-GitHub_Overview-24292F?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub overview" />
+  </a>
+  <a href="https://github.com/swaroopbagal?tab=contributions">
+    <img src="https://img.shields.io/badge/📈_View-Contributions-168B78?style=for-the-badge" alt="View GitHub contributions" />
+  </a>
 </div>
 
 <div align="center">
