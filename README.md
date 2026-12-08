@@ -1,191 +1,77 @@
 <!-- Profile README for github.com/swaroopbagal -->
 
 <div align="center">
-  <h1>👋 Welcome to Swaroop’s GitHub Profile!</h1>
-  <p><i>Explore my journey in software testing and QA automation.</i></p>
-</div>
+  <img src="assets/profile-banner.svg" width="100%" alt="Swaroop Bagal — Software Testing & QA Automation" />
 
-<div align="center">
-  <img src="assets/profile-banner.svg" alt="Swaroop Bagal | Software Testing and QA Automation" width="100%" />
-
-  <h2>🧪 Software Tester | QA Automation Engineer</h2>
+  <h1>Hi, I'm Swaroop Bagal 👋</h1>
+  <h3>Software Tester | QA Automation Engineer</h3>
   <p><b>Breaking Bugs • Building Quality • Automating Confidence</b></p>
-  <p>🎓 MCA Graduate (2025) · 🏅 C-DAC Certified · 📍 Pune, India</p>
-  <p>
-    <a href="https://github.com/swaroopbagal"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
-    <a href="https://www.linkedin.com/in/swaroop-bagal/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="mailto:swaroopbagal06@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-    <a href="tel:+917756860180">📞 +91 7756860180</a>
-  </p>
-  <p><img src="https://img.shields.io/badge/Open%20to-Entry--Level%20QA%20Roles-168B78?style=flat" alt="Open to QA opportunities" /></p>
+  <p>🎓 MCA Graduate · C-DAC Certified · 📍 Pune, India</p>
+
+  <a href="https://www.linkedin.com/in/swaroop-bagal/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:swaroopbagal06@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="tel:+917756860180"><img src="https://img.shields.io/badge/Phone-Call-168B78?style=for-the-badge&logo=phone&logoColor=white" alt="Call Swaroop" /></a>
 </div>
 
 ---
 
-## 👋 About Me
+### 👨‍💻 About Me
 
-I am an MCA graduate and C-DAC certified fresher focused on **Software Testing and QA Automation**. I enjoy understanding application workflows, designing effective test cases, identifying defects, and building reliable automation scripts.
+I'm an MCA graduate and C-DAC certified fresher focused on **manual testing and QA automation**. I enjoy exploring application workflows, designing test cases, finding defects and automating repetitive checks.
 
-- 🔍 Interested in Manual Testing, Functional Testing and Automation Testing
-- 🧪 Practising UI automation, API validation and database testing
-- 📚 Continuously improving Python, SQL and software testing skills
-- 🎯 Looking for entry-level Software Tester / QA Engineer opportunities
+- 🔍 Manual, functional, smoke, regression and integration testing
+- 🤖 UI automation with Python, Selenium, PyTest and POM
+- 🔌 API testing with Postman and Python Requests
+- 🗄️ SQL / MySQL data validation
+- 🐞 Defect tracking and Agile fundamentals with Jira
 
-## 🛠️ Technical Skills
+### 🧰 Tech Stack
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,selenium,mysql,git,github,postman,html,css&perline=8" alt="Python, Selenium, MySQL, Git, GitHub, Postman, HTML and CSS" />
 </div>
 
-| Area | Tools and skills |
+### 🚀 Featured QA Projects
+
+| Project | What it demonstrates |
 |---|---|
-| Manual Testing | Functional, smoke, sanity, regression, integration and negative testing |
-| Automation | Python, Selenium WebDriver, PyTest, Page Object Model |
-| API Testing | Postman, REST methods, status codes and JSON validation |
-| Database Testing | SQL, MySQL, joins and data validation |
-| Test Management | Test scenarios, test cases, test data, RTM and defect reports |
-| Tools & Process | Jira, Git, GitHub and Agile/Scrum fundamentals |
+| 🛒 [E-Commerce End-to-End Testing](https://github.com/swaroopbagal/ecommerce-end-to-end-testing) | Login, product, cart and checkout testing |
+| 🤖 [Selenium Python Automation](https://github.com/swaroopbagal/selenium-python-automation) | Browser automation using Python and PyTest |
+| ⚙️ [Selenium Automation Framework](https://github.com/swaroopbagal/selenium-automation-framework) | Page Object Model and reusable test structure |
+| 🔌 [REST API Automation](https://github.com/swaroopbagal/api-automation-testing) | API requests, status codes and response validation |
+| 🏦 [Banking App Manual Testing](https://github.com/swaroopbagal/banking-app-manual-testing) | Test scenarios, test cases and defect documentation |
+| 🗄️ [SQL Database Testing](https://github.com/swaroopbagal/sql-database-testing-) | SQL queries and database validation |
 
-
-## 🎓 Education & Certification
-
-| Qualification | Institution | Year |
-|---|---|---|
-| MCA | Dr. D. Y. Patil Centre for Management and Research, Chikhali | 2022–2025 |
-| BCS | Dr. D. Y. Patil Arts, Commerce and Science College, Pimpri | 2019–2022 |
-| PG-DAC (C-DAC) | Centre for Development of Advanced Computing (C-DAC), Nashik | 2025–2026 |
-
-## 🧰 QA Work I Can Do
-
-- Convert requirements and user stories into clear test scenarios and test cases.
-- Prepare positive, negative, boundary-value and exploratory test coverage.
-- Execute smoke, sanity, functional, integration and regression testing.
-- Report defects with clear steps, expected vs. actual results, severity and supporting evidence.
-- Retest fixes, verify related functionality and maintain regression coverage.
-- Validate APIs using Postman and verify backend data using SQL queries.
-
-## 📌 What You'll Find in My Repositories
-
-- Test plans, test scenarios and detailed test cases
-- Bug reports and test execution documentation
-- Python-based UI and API automation scripts
-- Reusable Page Object Model (POM) structure and PyTest tests
-- SQL queries for data validation
-- Project README files with setup steps and execution instructions
-
-## 🚀 Featured Projects
-
-Here are some hands-on projects that demonstrate my testing knowledge and practical skills.
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏦 Banking App – Manual QA</h3>
-      <p><b>Manual Testing · Python · PyTest</b></p>
-      <ul>
-        <li>Test scenarios and test cases for banking workflows</li>
-        <li>Test plan, RTM and defect documentation</li>
-        <li>Automation practice for core features</li>
-      </ul>
-      <a href="https://github.com/swaroopbagal/banking-app-manual-testing"><b>Explore project →</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛒 E-Commerce End-to-End Testing</h3>
-      <p><b>Python · Selenium · PyTest</b></p>
-      <ul>
-        <li>Shopping workflow test coverage</li>
-        <li>Login, product, cart and checkout scenarios</li>
-        <li>Browser-based UI automation practice</li>
-      </ul>
-      <a href="https://github.com/swaroopbagal/ecommerce-end-to-end-testing"><b>Explore project →</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧪 Selenium Python Automation</h3>
-      <p><b>Python · Selenium WebDriver · PyTest</b></p>
-      <ul>
-        <li>Automated browser interactions</li>
-        <li>Positive and negative test scenarios</li>
-        <li>Assertions and reusable test structure</li>
-      </ul>
-      <a href="https://github.com/swaroopbagal/selenium-python-automation"><b>Explore project →</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔌 REST API Automation</h3>
-      <p><b>Python · Requests · PyTest</b></p>
-      <ul>
-        <li>GET, POST, PUT and DELETE requests</li>
-        <li>Status-code and response-body checks</li>
-        <li>Positive and negative API validation</li>
-      </ul>
-      <a href="https://github.com/swaroopbagal/api-automation-testing"><b>Explore project →</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⚙️ Selenium Automation Framework</h3>
-      <p><b>Python · Selenium · PyTest · POM</b></p>
-      <ul>
-        <li>Page Object Model framework practice</li>
-        <li>Organised test structure and reusable utilities</li>
-        <li>Maintainable UI automation approach</li>
-      </ul>
-      <a href="https://github.com/swaroopbagal/selenium-automation-framework"><b>Explore project →</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🗄️ SQL Database Testing</h3>
-      <p><b>SQL · MySQL</b></p>
-      <ul>
-        <li>Database and data validation practice</li>
-        <li>NULL, duplicate and integrity checks</li>
-        <li>Joins and query-based verification</li>
-      </ul>
-      <a href="https://github.com/swaroopbagal/sql-database-testing-"><b>Explore project →</b></a>
-    </td>
-  </tr>
-</table>
-
-## 🔍 My Testing Approach
+### 🔄 My Testing Workflow
 
 <div align="center">
-  <img src="assets/testing-approach.svg" alt="My software testing approach" width="100%" />
+  <img src="assets/testing-approach.svg" width="100%" alt="Understand requirements, plan, design tests, execute, report defects and retest" />
 </div>
 
-1. **Understand** – Review requirements and application workflows.
-2. **Plan** – Identify scope, risks and test scenarios.
-3. **Design** – Prepare test cases and test data.
-4. **Execute** – Perform manual and automation tests.
-5. **Report** – Log clear defects with evidence in Jira.
-6. **Retest** – Verify fixes and perform regression testing.
+**Understand → Plan → Design → Execute → Report → Retest**
 
-## 📊 GitHub Statistics
+### 📊 GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=swaroopbagal&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&theme=github_dark" height="175" alt="GitHub profile statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=swaroopbagal&layout=compact&langs_count=8&hide_border=true&theme=github_dark" height="175" alt="Most used programming languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=swaroopbagal&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=swaroopbagal&layout=compact&hide_border=true&theme=github_dark" alt="Most used languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=swaroopbagal&hide_border=true&theme=github-dark-blue" height="170" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=swaroopbagal&hide_border=true&theme=github-dark-blue" height="150" alt="GitHub contribution streak" />
 </div>
 
-## 🎯 Currently Focusing On
+### 🎯 Currently Learning
 
-- Strengthening Python and Selenium automation
-- Practising PyTest and Page Object Model
-- Improving API testing with Postman
-- Writing clear test cases and defect reports
-- Building SQL skills for backend data validation
+Python automation · PyTest · Selenium POM · API testing · SQL
 
 ---
 
 <div align="center">
   <h3>🤝 Let's Connect</h3>
-  <p>I'm always open to learning, collaboration and entry-level QA opportunities.</p>
-  <a href="tel:+917756860180">📞 +91 7756860180</a> ·
-  <a href="mailto:swaroopbagal06@gmail.com">✉️ Email</a> ·
+  <p>Open to entry-level Software Tester and QA Engineer opportunities.</p>
+  <a href="mailto:swaroopbagal06@gmail.com">Email</a> ·
   <a href="https://www.linkedin.com/in/swaroop-bagal/">LinkedIn</a> ·
-  <a href="https://github.com/swaroopbagal">GitHub</a>
-  <p><i>Thanks for visiting my profile! ⭐</i></p>
+  <a href="tel:+917756860180">Call</a>
+  <p><sub>⭐ Thanks for visiting my profile!</sub></p>
 </div>
