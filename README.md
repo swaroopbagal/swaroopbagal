@@ -20,6 +20,14 @@
   <p><img src="https://img.shields.io/badge/Open%20to-Entry--Level%20QA%20Roles-168B78?style=flat" alt="Open to QA opportunities" /></p>
 </div>
 
+<div align="center">
+  <h3>⚡ QA Automation at a Glance</h3>
+  <img src="assets/qa-hero-overview.svg" alt="QA automation workflow: requirements, test design, automation, validation, reporting and retesting" width="100%" />
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=python,selenium,pytest,postman,mysql,git,github,jira&perline=8" alt="Python, Selenium, PyTest, Postman, MySQL, Git, GitHub and Jira logos" />
+  <p><b>🔎 Manual QA</b> &nbsp; • &nbsp; <b>🤖 UI Automation</b> &nbsp; • &nbsp; <b>🔌 API Testing</b> &nbsp; • &nbsp; <b>🗄️ SQL Validation</b></p>
+</div>
+
 ---
 
 ## 👋 About Me
