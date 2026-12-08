@@ -171,6 +171,23 @@ A quick visual look at the testing concepts and automation structure I practise.
   <img src="assets/automation-framework.svg" alt="Python PyTest Selenium Page Object Model automation framework architecture" width="100%" />
 </div>
 
+## 🔄 Software Testing Workflows
+
+<div align="center">
+  <img src="assets/sdlc-stlc-flow.svg" alt="SDLC and STLC phases comparison diagram" width="100%" />
+  <br/><br/>
+  <img src="assets/bug-life-cycle.svg" alt="Bug life cycle from new to assigned, fixed, retested and closed" width="100%" />
+</div>
+
+## 🧪 Testing Coverage Snapshot
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Functional%20Testing-Covered-2563EB?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Functional testing" />
+  <img src="https://img.shields.io/badge/UI%20Automation-Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="UI automation" />
+  <img src="https://img.shields.io/badge/API%20Testing-Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="API testing" />
+  <img src="https://img.shields.io/badge/Database%20Testing-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="Database testing" />
+</div>
+
 ## 🧩 Tools & Technology Logos
 
 <div align="center">
