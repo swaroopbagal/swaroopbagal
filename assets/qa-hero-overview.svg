@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">QA automation workflow</title><desc id="desc">A modern dark technology diagram showing requirements, test design, automation, API and database validation, and reporting.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101a35"/><stop offset="1" stop-color="#172554"/></linearGradient><linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
+<rect width="1200" height="300" rx="24" fill="url(#bg)"/><circle cx="1080" cy="35" r="110" fill="#2563eb" opacity=".12"/><circle cx="80" cy="290" r="130" fill="#06b6d4" opacity=".10"/>
+<text x="54" y="55" fill="#93c5fd" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">QUALITY ENGINEERING • QA AUTOMATION</text>
+<text x="54" y="94" fill="#fff" font-family="Arial,sans-serif" font-size="30" font-weight="700">From requirements to reliable releases</text>
+<path d="M180 181 H1020" stroke="url(#line)" stroke-width="4" stroke-linecap="round"/>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<g><circle cx="180" cy="181" r="35" fill="#1e40af" stroke="#60a5fa" stroke-width="2"/><text x="180" y="189" fill="#fff" font-size="24">01</text><text x="180" y="244" fill="#e2e8f0" font-size="17" font-weight="700">REQUIREMENTS</text><text x="180" y="267" fill="#94a3b8" font-size="13">Understand scope</text></g>
+<g><circle cx="390" cy="181" r="35" fill="#075985" stroke="#38bdf8" stroke-width="2"/><text x="390" y="189" fill="#fff" font-size="24">02</text><text x="390" y="244" fill="#e2e8f0" font-size="17" font-weight="700">TEST DESIGN</text><text x="390" y="267" fill="#94a3b8" font-size="13">Scenarios & cases</text></g>
+<g><circle cx="600" cy="181" r="35" fill="#166534" stroke="#4ade80" stroke-width="2"/><text x="600" y="189" fill="#fff" font-size="24">03</text><text x="600" y="244" fill="#e2e8f0" font-size="17" font-weight="700">AUTOMATION</text><text x="600" y="267" fill="#94a3b8" font-size="13">Python • Selenium • PyTest</text></g>
+<g><circle cx="810" cy="181" r="35" fill="#7c2d12" stroke="#fb923c" stroke-width="2"/><text x="810" y="189" fill="#fff" font-size="24">04</text><text x="810" y="244" fill="#e2e8f0" font-size="17" font-weight="700">VALIDATION</text><text x="810" y="267" fill="#94a3b8" font-size="13">API • SQL • UI</text></g>
+<g><circle cx="1020" cy="181" r="35" fill="#581c87" stroke="#c084fc" stroke-width="2"/><text x="1020" y="189" fill="#fff" font-size="24">05</text><text x="1020" y="244" fill="#e2e8f0" font-size="17" font-weight="700">REPORT & RETEST</text><text x="1020" y="267" fill="#94a3b8" font-size="13">Jira • Regression</text></g>
+</g></svg>
